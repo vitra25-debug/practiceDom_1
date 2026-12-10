@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script type="text/javascript">
+    function setResults(resultString) {
+      var tempString = resultString;
+      if (document.getElementById("radioLC").checked) {
+        tempString = tempString.toLowerCase();
+      } else if (document.getElementById("radioUC").checked) {
+        tempString = tempString.toUpperCase();
+      }
+      document.getElementById("resultField").value = tempString;
+    }
+    </script>
+    
+</head>
+<body>
+    <form>
+    <button type="button" onclick="setResults('good results')">
+        Good Results
+    </button>
+
+    <button type="button" onclick="setResults('bad results')">
+        Bad Results
+    </button>
+
+    <br><br>
+
+    Result:
+    <input type="text" id="resultField" value="bad results">
+
+    <br>
+
+    <input type="radio" id="radioLC" name="case" checked>
+    Lower case
+
+    <input type="radio" id="radioUC" name="case">
+    Upper case
+
+    <br>
+
+    <button type="reset">Reset</button>
+</form>
+    
+</body>
+</html>
